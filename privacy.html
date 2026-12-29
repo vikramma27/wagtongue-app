@@ -23,7 +23,7 @@
   <div class="wrap"><h1>Privacy</h1><p>What Wagtongue knows about you, what it cannot know, and how to remove it.</p></div>
 </header>
 <main id="main" class="wrap plain">
-  <p class="note">As of 27 December 2026. Wagtongue is free of charge and has had no outside security audit.</p>
+  <p class="note">As of 29 December 2026. Wagtongue is free of charge and has had no outside security audit.</p>
 
   <h2>In short</h2>
   <ul>
@@ -38,11 +38,12 @@
   <ul>
     <li><b>Your account:</b> the handle you chose, a random number, public keys, and the day it was made.</li>
     <li><b>Your devices:</b> a name for each, its public keys, and the day it was last in touch with the service.</li>
+    <li><b>When you were last here:</b> the moment you last closed the app, and which of your contacts may see it. Only this one time, no history. Turn off "Online and last seen" under Privacy, and nothing of it is kept.</li>
     <li><b>Sums for each day:</b> how many accounts and phones there are, how many accounts are new, and how many had a phone in touch on that day and in the last 7 and 30 days. Only these totals are kept, for two years, and only the operator sees them. No account, handle or address stands beside them.</li>
     <li><b>Messages that wait:</b> sealed, with who sent them to whom and when. They go as soon as the phone has them, after 30 days at the latest.</li>
     <li><b>Files that wait:</b> sealed, with their size and who sent them. They go when every phone has them, after 30 days at the latest.</li>
     <li><b>Invitations:</b> for 7 days.</li>
-    <li><b>Games:</b> the moves, and the scores between two people.</li>
+    <li><b>Games:</b> the moves, and the scores between two people. For the word game also which of its hidden words you have met, so that none comes twice: only that, not when or with whom, and it is deleted with your account. How often a word was found or typed is counted for the word, not for a person.</li>
     <li><b>A safety copy:</b> once a day a copy of the accounts, devices, invitations, scores, sums for each day and the random numbers for copies in people's own clouds is locked with a key that only the operator has. It is kept for 90 days in a closed place at GitHub, in case the service is lost. No messages and no files are in it.</li>
     <li><b>Internet addresses:</b> only to stop floods and mass sign-ups. The number of sign-ups from an address goes after two days at most. Cloudflare, which carries the traffic, sees the addresses too and keeps its own records.</li>
   </ul>
@@ -53,6 +54,9 @@
   <ul>
     <li><b>The photos and videos of your phone:</b> once you allow it, the app shows them while you choose something to send. It keeps no list of them. Only what you choose leaves the phone.</li>
     <li><b>The address book of your phone:</b> once you allow it, the app reads names and numbers while you choose one to send. They are not kept, not compared with anybody and not sent. Only the one you choose goes to the person you send it to.</li>
+    <li><b>Suggested words:</b> the phone counts what you usually write, to whom and when. Hidden and disappearing chats are left out. What you delete is forgotten.</li>
+    <li><b>Your place, only if you turn it on:</b> the app looks at the phone's last known rough position while it is open, and keeps a few points without names or addresses. They are in no backup and are never sent.</li>
+    <li><b>Your steps:</b> if you turn on "Your walk", the app reads your phone's step counter (Android's permission "Physical activity"). Steps, and height and weight if you enter them, stay encrypted on your phone and in your own backup if you make one. We never receive them, and no location is used. A card goes only to whom you send it, with only the numbers you chose. You can stop and delete everything at any time.</li>
     <li><b>If you do not allow it,</b> Android's own window opens instead, and the app gets only what you pick there. You can change both at any time under Settings, Storage and data.</li>
     <li><b>"Save to the phone's gallery"</b> is off until you switch it on. Then photos and videos you receive are copied to the phone's gallery, where other apps can read them. What can be viewed once or disappears is never copied.</li>
   </ul>
@@ -67,7 +71,17 @@
     <li><b>The other person in a call:</b> calls go straight from phone to phone where possible, so the other phone sees your internet address. In a call of more than two, a third phone in it can pass the call on between two that cannot reach each other; it can neither hear nor see what it passes on. Whoever is in a call with you can record it on their own phone, and the app does not tell you when somebody does. A recording stays on the phone that made it; it never comes to us.</li>
     <li><b>The person you send a large file to:</b> files over 100 MB do not go through our service, but straight from phone to phone, so the other phone sees your internet address, and you see theirs. If you hide your address in calls, the app asks you first. To find the way, both phones ask an address finder of Cloudflare how they look from outside; it sees your internet address, and nothing of the file.</li>
     <li><b>Relays for calls, ExpressTURN and Metered:</b> when two phones cannot reach each other directly, or when you hide your internet address, the call goes through a relay. ExpressTURN is asked at every call, so it sees your internet address and when you call, also when the call then goes straight from phone to phone. Metered only helps voice calls that find no other way. What is said and shown stays encrypted between the phones: a relay passes on what it cannot read.</li>
-    <li><b>GitHub,</b> which holds this website, the app to download and the assistant's models, sees who fetches them and counts how often the app is downloaded.</li>
+    <li><b>GitHub,</b> which holds this website, the app to download, the assistant's models and the extra moving stickers, sees who fetches them and counts how often the app is downloaded.</li>
+  </ul>
+
+  <h2 id="blomp">Your own copy at Blomp</h2>
+  <p>This is optional, and it is off until you set it up (Settings, Backup). You keep the copy in an account that you open at Blomp yourself.</p>
+  <ul>
+    <li>Your chats and files are encrypted on the phone before they go there. Blomp stores them and cannot read them.</li>
+    <li>The address and the password of that account stay on your phone, locked with a key that only this phone has. They go only to Blomp, never to our service.</li>
+    <li>If the app makes the password, it is put on the clipboard for Blomp's page and cleared from there once you are connected. An account that is not finished is forgotten after seven days.</li>
+    <li>The app looks only at its own folder there. If you wish, the chats lie in your Google Drive as well, encrypted in the same way; photos and files do not.</li>
+    <li>You can end either at any time, and the app can delete what lies there. What Blomp keeps about your account is said in its own privacy notice.</li>
   </ul>
 
   <h2 id="drive">Your own copy in Google Drive</h2>
